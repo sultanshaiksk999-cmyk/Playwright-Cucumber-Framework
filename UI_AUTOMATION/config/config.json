@@ -1,0 +1,11 @@
+{
+    "QA": {
+        "baseURL": "https://www.saucedemo.com/"
+    },
+    "UAT": {
+        "baseURL": "https://www.saucedemo.com/inventory.html"
+    },
+    "PROD": {
+        "baseURL": "https://www.saucedemo.com/"
+    }
+}
