@@ -15,17 +15,17 @@ Before(async function (this: CustomWorld, scenario) {
     // Browser selection
     if (tags.includes('@chrome')) {
         this.browser = await chromium.launch({
-            headless: false
+            headless: true  // true for jenkins run false for local UI run
         });
     }
     else if (tags.includes('@firefox')) {
         this.browser = await firefox.launch({
-            headless: false
+            headless: true
         });
     }
     else if (tags.includes('@webkit')) {
         this.browser = await webkit.launch({
-            headless: false
+            headless: true
         });
     }
     else {
@@ -57,7 +57,7 @@ Before(async function (this: CustomWorld, scenario) {
 After(async function (this: CustomWorld, scenario) {
 
     // Screenshot on failure
-    if (scenario.result?.status === Status.FAILED) {
+    if (scenario.result?.status === Status.FAILED && this.page) {
 
         const screenshot = await this.page.screenshot();
 
