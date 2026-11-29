@@ -1,17 +1,17 @@
 Feature: Login Functionality
 
-#     @smoke
-#     Scenario Outline: Successful login with valid credentials
-#         Given user is on the login page
-#         When user enters username "<username>" and password "<password>"
-#         And user clicks on the login button
-#         Then user should navigate to the dashboard
+  # @smoke  @chrome
+  # Scenario Outline: Successful login with valid credentials
+  #   Given user is on the login page
+  #   When user enters username "<username>" and password "<password>"
+  #   And user clicks on the login button
+  #   Then user should navigate to the dashboard
 
-#         Examples:
-#             | username                | password     |
-#             | standard_user           | secret_sauce |
-#             | problem_user            | secret_sauce |
-#             | performance_glitch_user | secret_sauce |
+  #   Examples:
+  #     | username                | password     |
+  #     | standard_user           | secret_sauce |
+  #     | problem_user            | secret_sauce |
+  #     | performance_glitch_user | secret_sauce |
 
 
 
@@ -42,7 +42,6 @@ Feature: Login Functionality
 
 
 
-# Feature: Login Functionality
 
 #   Scenario Outline: Successful login in <browser>
 #     Given user is on the login page
