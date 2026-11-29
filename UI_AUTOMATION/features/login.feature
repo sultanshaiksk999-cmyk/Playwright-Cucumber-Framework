@@ -37,7 +37,7 @@ Feature: Login Functionality
         Given user is on the login page
         When user enters username "performance_glitch_user" and password "secret_sauce"
         And user clicks on the login button
-        Then user should navigate to the dashboard
+        Then user should navigate to the dashboard 
 
 
 
