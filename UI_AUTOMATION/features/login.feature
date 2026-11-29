@@ -54,12 +54,12 @@ Feature: Login Functionality
 #       | browser |
 #       | chrome  |
 
-    # @firefox
-    # Examples: Firefox
-    #   | browser |
-    #   | firefox |
+# @firefox
+# Examples: Firefox
+#   | browser |
+#   | firefox |
 
-    # @webkit
-    # Examples: WebKit
-    #   | browser |
-    #   | webkit  |
+# @webkit
+# Examples: WebKit
+#   | browser |
+#   | webkit  |
