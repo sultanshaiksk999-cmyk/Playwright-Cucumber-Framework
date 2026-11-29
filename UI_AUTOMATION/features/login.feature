@@ -1,6 +1,5 @@
-# Feature: Login Functionality
+Feature: Login Functionality
 
-<<<<<<< Updated upstream
 #     @smoke
 #     Scenario Outline: Successful login with valid credentials
 #         Given user is on the login page
@@ -13,20 +12,6 @@
 #             | standard_user           | secret_sauce |
 #             | problem_user            | secret_sauce |
 #             | performance_glitch_user | secret_sauce |
-=======
-  # @smoke  @chrome
-  # Scenario Outline: Successful login with valid credentials
-  #   Given user is on the login page
-  #   When user enters username "<username>" and password "<password>"
-  #   And user clicks on the login button
-  #   Then user should navigate to the dashboard
-
-  #   Examples:
-  #     | username                | password     |
-  #     | standard_user           | secret_sauce |
-  #     | problem_user            | secret_sauce |
-  #     | performance_glitch_user | secret_sauce |
->>>>>>> Stashed changes
 
 
 
@@ -57,21 +42,18 @@
 
 
 
-<<<<<<< Updated upstream
-Feature: Login Functionality
-=======
->>>>>>> Stashed changes
+# Feature: Login Functionality
 
-  Scenario Outline: Successful login in <browser>
-    Given user is on the login page
-    When user enters username "standard_user" and password "secret_sauce"
-    And user clicks on the login button
-    Then user should navigate to the dashboard
+#   Scenario Outline: Successful login in <browser>
+#     Given user is on the login page
+#     When user enters username "standard_user" and password "secret_sauce"
+#     And user clicks on the login button
+#     Then user should navigate to the dashboard
 
-    @chrome
-    Examples: Chrome
-      | browser |
-      | chrome  |
+#     @chrome
+#     Examples: Chrome
+#       | browser |
+#       | chrome  |
 
     # @firefox
     # Examples: Firefox
