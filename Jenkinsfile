@@ -27,5 +27,18 @@ pipeline {
                 bat 'npm test'
             }
         }
+
+        stage('Publish HTML Report') {
+            steps {
+               publishHTML([
+                           reportDir: 'UI_AUTOMATION/reports',
+                           reportFiles: 'cucumber-report.html',
+                           reportName: 'Cucumber HTML Report',
+                           keepAll: true,
+                           alwaysLinkToLastBuild: true,
+                           allowMissing: true
+                        ])
+                   }
+            }
     }
 }
