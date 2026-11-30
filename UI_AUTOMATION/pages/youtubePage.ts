@@ -1,5 +1,6 @@
 
 import { Page, expect } from '@playwright/test';
+import { ConfigReader } from '../utils/ConfigReader';
 
 export class YouTubePage {
 
@@ -7,7 +8,10 @@ export class YouTubePage {
 
     // Open YouTube
     async openYouTube() {
-        await this.page.goto('https://www.youtube.com/');
+
+        const config = ConfigReader.getConfig();
+        await this.page.goto(config.youtubeURL);
+        console.log("Environment URL:", config.youtubeURL);
     }
 
     // Enter search text
@@ -19,7 +23,7 @@ export class YouTubePage {
 
     // Click search button
     async clickSearchButton() {
-         await this.page.getByRole('button', { name: 'Search', description: 'Search' }).click();
+        await this.page.getByRole('button', { name: 'Search', description: 'Search' }).click();
     }
 
     // Verify search results

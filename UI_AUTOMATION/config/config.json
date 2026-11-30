@@ -1,11 +1,14 @@
 {
     "QA": {
-        "baseURL": "https://www.saucedemo.com/"
+        "baseURL": "https://www.saucedemo.com/",
+        "youtubeURL": "https://www.youtube.com/"
     },
     "UAT": {
-        "baseURL": "https://www.saucedemo.com/inventory.html"
+        "baseURL": "https://www.saucedemo.com/inventory.html",
+        "youtubeURL": "https://www.youtube.com/"
     },
     "PROD": {
-        "baseURL": "https://www.saucedemo.com/"
+        "baseURL": "https://www.saucedemo.com/",
+        "youtubeURL": "https://www.youtube.com/"
     }
 }
