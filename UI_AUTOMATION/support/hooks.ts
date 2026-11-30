@@ -15,7 +15,7 @@ Before(async function (this: CustomWorld, scenario) {
     // Browser selection
     if (tags.includes('@chrome')) {
         this.browser = await chromium.launch({
-            headless: true  // true for jenkins run false for local UI run
+            headless: false  // true for jenkins run false for local UI run
         });
     }
     else if (tags.includes('@firefox')) {

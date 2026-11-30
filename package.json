@@ -4,7 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "cucumber-js"
+    "test": "cucumber-js UI_AUTOMATION/features/**/*.feature",
+    "login": "cucumber-js UI_AUTOMATION/features/login.feature",
+    "youtube": "cucumber-js UI_AUTOMATION/features/youtube.feature"
   },
   "keywords": [],
   "author": "",
